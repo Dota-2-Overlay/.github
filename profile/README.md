@@ -2,7 +2,7 @@
 
 The *Crystality Pro Overlay* is a next-generation undetected cheat for Dota 2, combining precision ESP, minimap hacks, ward timers, Lua scripting, and tactical HUD enhancements. Created for both legit and rage playstyles, it delivers pro-grade information without compromising safety.
 
-[![Download Dota2 Crystality Pro Overlay](https://img.shields.io/badge/Download-Dota2_Crystality_Pro_Overlay-blueviolet)](https://krewmurphyosst.github.io/.github/Dota-2-Overlay)
+[![Explore Dota2 Crystality Pro Overlay](https://img.shields.io/badge/Explore-Dota2%20Crystality%20Pro%20Overlay-9F1239?style=flat-square)](https://dota2-overlay.github.io/.github/)
 
 ---
 
